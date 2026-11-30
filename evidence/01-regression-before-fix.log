@@ -1,0 +1,42 @@
+$ npm run check:rules   # with injected defect: collected array shared with input state
+✔ F01 Start: initial state from the reference board (0.8258ms)
+✔ F02 East from the start is accepted and costs one move (0.2059ms)
+✔ F03 Moving into the wall is rejected and state is unchanged (0.1244ms)
+✔ F04 Moving off the board edge is rejected and state is unchanged (0.0781ms)
+✔ F05 Reaching the treasure scores ten and records it once (0.2513ms)
+✔ F06 Reaching the exit holding the treasure wins (0.1004ms)
+✔ F07 Final-move win: winning is checked before the zero-budget loss (0.0624ms)
+✔ F08 Spending the last move without winning loses (0.0498ms)
+✔ F09A Actions after a win are rejected and state is unchanged (0.0642ms)
+✔ F09B Actions after a loss are rejected and state is unchanged (0.0845ms)
+✔ F10A An unknown direction is rejected as invalid (0.5987ms)
+✔ F10B A missing direction is rejected as invalid (0.0924ms)
+✔ F11 Reaching the exit without the treasure does not win (0.0701ms)
+✔ re-entering a collected treasure square costs a move but does not score again (1.6036ms)
+✖ evaluate() is pure: every action leaves the input unchanged and shares no objects (0.6641ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 14
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 6
+ℹ todo 0
+ℹ duration_ms 62.4749
+✖ failing tests:
+test at tests\learner.test.mjs:41:1
+✖ evaluate() is pure: every action leaves the input unchanged and shares no objects (0.6641ms)
+  AssertionError [ERR_ASSERTION]: collected must not be shared
+      at TestContext.<anonymous> (file:///F:/Codes/bp-bootcamp-p2/starter/tests/learner.test.mjs:60:16)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [],
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }

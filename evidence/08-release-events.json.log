@@ -1,0 +1,407 @@
+$ curl http://127.0.0.1:4182/api/events   # rows stored by the release collector during the checks
+{
+  "events": [
+    {
+      "receivedAt": "2026-11-30T15:24:10.652Z",
+      "requestId": "ca151b9f-9d40-471e-8a57-44b2ecfa9d22",
+      "runId": "run-b42b89a4",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:10.934Z",
+      "requestId": "d5c65278-fa5b-40b0-af0c-1e2785afaa46",
+      "runId": "run-05d1ecb9",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.034Z",
+      "requestId": "b6a71416-cab7-4e77-8818-34d2954215a1",
+      "runId": "run-a272df70",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.501Z",
+      "requestId": "be719c7a-89dd-49ed-9126-8248d4710a36",
+      "runId": "run-06e83ae3",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.568Z",
+      "requestId": "4e890c69-3b73-48c2-871e-7cbec22d1373",
+      "runId": "run-06e83ae3",
+      "sequence": 2,
+      "action": "north",
+      "accepted": false,
+      "before": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.818Z",
+      "requestId": "8e4c7558-96b1-4b93-85d3-f30578f65e19",
+      "runId": "run-3a64a2e4",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.884Z",
+      "requestId": "7c730c93-2032-44e0-b5ec-ed5d07bca692",
+      "runId": "run-5cdc6400",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.917Z",
+      "requestId": "fc026581-06ce-4f6f-926d-096e7fd36ebb",
+      "runId": "run-5cdc6400",
+      "sequence": 2,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 2,
+          "y": 0
+        },
+        "movesRemaining": 4,
+        "score": 10,
+        "collected": [
+          "t1"
+        ],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.951Z",
+      "requestId": "04d16c0c-b128-42dd-a6e9-bc7029f54204",
+      "runId": "run-5cdc6400",
+      "sequence": 3,
+      "action": "south",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 2,
+          "y": 0
+        },
+        "movesRemaining": 4,
+        "score": 10,
+        "collected": [
+          "t1"
+        ],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 2,
+          "y": 1
+        },
+        "movesRemaining": 3,
+        "score": 10,
+        "collected": [
+          "t1"
+        ],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:11.984Z",
+      "requestId": "f9da081c-56c1-4323-885f-9522a1085f0c",
+      "runId": "run-5cdc6400",
+      "sequence": 4,
+      "action": "south",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 2,
+          "y": 1
+        },
+        "movesRemaining": 3,
+        "score": 10,
+        "collected": [
+          "t1"
+        ],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 2,
+          "y": 2
+        },
+        "movesRemaining": 2,
+        "score": 10,
+        "collected": [
+          "t1"
+        ],
+        "status": "won"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:12.218Z",
+      "requestId": "71c9ab71-d07d-49e2-8825-ce734fe90257",
+      "runId": "run-5c37d22b",
+      "sequence": 1,
+      "action": "north",
+      "accepted": false,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:12.268Z",
+      "requestId": "e9324ba1-a3d0-485c-be2e-35875508e697",
+      "runId": "run-5c37d22b",
+      "sequence": 2,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:12.300Z",
+      "requestId": "56b305aa-56bd-45d1-bf2e-686227ef4a8e",
+      "runId": "run-5c37d22b",
+      "sequence": 3,
+      "action": "south",
+      "accepted": false,
+      "before": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    },
+    {
+      "receivedAt": "2026-11-30T15:24:12.968Z",
+      "requestId": "2632179a-3248-4554-9ddd-49382bc015a9",
+      "runId": "run-fe12b047",
+      "sequence": 1,
+      "action": "east",
+      "accepted": true,
+      "before": {
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "movesRemaining": 6,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      },
+      "after": {
+        "position": {
+          "x": 1,
+          "y": 0
+        },
+        "movesRemaining": 5,
+        "score": 0,
+        "collected": [],
+        "status": "playing"
+      }
+    }
+  ]
+}

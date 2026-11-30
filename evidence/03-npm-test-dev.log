@@ -1,0 +1,39 @@
+$ npm test   # dev server started by Playwright (X-Lab-Release: development)
+✔ F01 Start: initial state from the reference board (0.7821ms)
+✔ F02 East from the start is accepted and costs one move (0.221ms)
+✔ F03 Moving into the wall is rejected and state is unchanged (0.1111ms)
+✔ F04 Moving off the board edge is rejected and state is unchanged (0.0849ms)
+✔ F05 Reaching the treasure scores ten and records it once (0.0781ms)
+✔ F06 Reaching the exit holding the treasure wins (0.0789ms)
+✔ F07 Final-move win: winning is checked before the zero-budget loss (0.0771ms)
+✔ F08 Spending the last move without winning loses (0.0484ms)
+✔ F09A Actions after a win are rejected and state is unchanged (0.0643ms)
+✔ F09B Actions after a loss are rejected and state is unchanged (0.0839ms)
+✔ F10A An unknown direction is rejected as invalid (0.0564ms)
+✔ F10B A missing direction is rejected as invalid (0.0975ms)
+✔ F11 Reaching the exit without the treasure does not win (0.1058ms)
+✔ re-entering a collected treasure square costs a move but does not score again (1.2177ms)
+✔ evaluate() is pure: every action leaves the input unchanged and shares no objects (0.4674ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 6
+ℹ todo 0
+ℹ duration_ms 60.0269
+Running 12 tests using 1 worker
+  ok  1 [chromium] › tests\browser\events.spec.mjs:14:1 › an actual action is recorded and visible in the local event view (500ms)
+  ok  2 [chromium] › tests\browser\events.spec.mjs:29:1 › a restart starts a new run whose sequence begins at one (350ms)
+  ok  3 [chromium] › tests\browser\events.spec.mjs:42:1 › collector failure is reported without undoing the action (193ms)
+X-Lab-Release: development  (P2_URL=unset)
+  ok  4 [chromium] › tests\browser\learner-events.spec.mjs:10:1 › target server identifies itself (packed release when P2_URL is set) (11ms)
+  ok  5 [chromium] › tests\browser\learner-events.spec.mjs:18:1 › recorded events persist across reloads and render in the event view (311ms)
+  ok  6 [chromium] › tests\browser\lifecycle.spec.mjs:5:1 › public start, progress, finish and fresh restart (394ms)
+  ok  7 [chromium] › tests\browser\lifecycle.spec.mjs:26:1 › a rejected action is reported and leaves the state unchanged (252ms)
+  ok  8 [chromium] › tests\browser\request-failure.spec.mjs:5:1 › loading is visible before the response, then the data is verified (93ms)
+  ok  9 [chromium] › tests\browser\request-failure.spec.mjs:27:3 › HTTP failure is reported and no game starts from it (114ms)
+  ok 10 [chromium] › tests\browser\request-failure.spec.mjs:27:3 › malformed JSON is reported and no game starts from it (127ms)
+  ok 11 [chromium] › tests\browser\request-failure.spec.mjs:27:3 › unexpected definition is reported and no game starts from it (114ms)
+  ok 12 [chromium] › tests\browser\request-failure.spec.mjs:37:1 › a failed reload preserves the last confirmed session (233ms)
+  12 passed (4.4s)
