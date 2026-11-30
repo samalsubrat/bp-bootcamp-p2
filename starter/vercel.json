@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build && rm -rf public && mkdir public && cp -r index.html events.html site.css dist public/",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.mjs": { "includeFiles": "fixtures/**" }
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api" },
+    { "source": "/healthz", "destination": "/api" }
+  ]
+}
